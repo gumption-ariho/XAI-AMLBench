@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [{ name = "XAI-AMLBench contributors" }]
-keywords = ["anti-money-laundering", "explainable-ai", "graph-neural-networks", "fincen", "regtech"]
+keywords = ["anti-money-laundering", "explainable-ai", "graph-neural-networks", "regtech"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
@@ -60,7 +60,8 @@ xai = [
 ]
 kafka = ["kafka-python"]
 neo4j = ["neo4j"]
-test = ["pytest>=7", "pytest-cov"]
+test = ["pytest>=7", "pytest-cov", "pyotp", "prometheus-client", "prometheus-fastapi-instrumentator",
+        "fastapi", "httpx", "pydantic", "scikit-learn", "scipy", "psycopg[binary]", "immudb-py", "uvicorn"]
 dev = ["xai-amlbench[gnn,xgboost,xai,kafka,neo4j,test]"]
 
 [project.urls]
